@@ -12,10 +12,10 @@
 * `PIM` - Penalty minutes
 * `SOG` - Shots on goal
 * `GWG` - Game-winning goals
-* `G.1` - Powerplay goals
-* `A.1` - Powerplay assists
-* `G.2` - Shorthanded goals
-* `A.2` - Shorthanded assists
+* `PPG` - Powerplay goals
+* `PPA` - Powerplay assists
+* `SHG` - Shorthanded goals
+* `SHA` - Shorthanded assists
 
 **Defensive Stats**
 
