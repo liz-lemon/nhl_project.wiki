@@ -1,6 +1,6 @@
 # Welcome to the nhl_project wiki!
 
-## Key Abbreviations:
+## Data Dictionary:
 
 ### Player Stats
 
